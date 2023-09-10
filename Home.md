@@ -1,4 +1,5 @@
 Bienvenidos a INF236-2023-2-PAR201-GRUPO-05 wiki!
-
+* [Objetivos y Criterios de éxito](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Objetivos-y-criterios-del-%C3%A9xito-del-proyecto)
+* [Actores Relevantes](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Actores-relevantes)
 * [Diagrama de Contexto](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Contexto)
 * [Modelo de Dominio](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Modelo-de-Dominio)
