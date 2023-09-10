@@ -1,1 +1,1 @@
-actores
+Los actores relevantes para este proyecto son los enfermeros y médicos, ya que de ellos depende la asignación de cada examen a los pacientes, otros actores relevantes son el personal administrativo, los cuales pueden ser, enfermeros, médicos y/o personal de recursos humanos.
