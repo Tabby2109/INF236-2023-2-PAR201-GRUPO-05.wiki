@@ -7,4 +7,5 @@ Contamos con las bases del proyecto montadas en el repositorio GitHub, en base a
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/ae65628b-ed4f-48f8-b2be-f53137bbc3e0)
 
 -- Server corriendo con 'npm run dev'
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/eba5c471-6726-4c46-92dc-a9b6761dee74)
+![img2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/e3829e5a-cf9c-442a-b5e2-f7bd47d737eb)
+
