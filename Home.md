@@ -6,4 +6,5 @@ Bienvenidos a INF236-2023-2-PAR201-GRUPO-05 wiki!
 * [Modelo de Dominio](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Modelo-de-Dominio)
 * [Diagrama de Secuencia HU: 01](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Secuencia-%7C-HU-01:-Tomar-Hora)
 * [Diagrama de Secuencia HU: 02](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Secuencia-%7C-HU-02:-Evitar-topes-y-confusiones)
+* [Diagrama de Secuencia HU: 03](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Secuencia-%7C-HU-03:-Reagendar-horas)
 * [Evidencia](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Evidencia)
