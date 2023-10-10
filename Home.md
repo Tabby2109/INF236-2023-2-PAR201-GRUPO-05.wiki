@@ -4,3 +4,4 @@ Bienvenidos a INF236-2023-2-PAR201-GRUPO-05 wiki!
 * [Actores Relevantes](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Actores-relevantes)
 * [Diagrama de Contexto](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Contexto)
 * [Modelo de Dominio](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Modelo-de-Dominio)
+* [Diagrama de Secuencia HU: 01](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Secuencia-%7C-HU-01:-Tomar-Hora)
