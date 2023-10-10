@@ -1,3 +1,4 @@
 Contamos con las bases del proyecto montadas en el repositorio GitHub, en base a la cápsula Stack-Mern que nos otorgaron.
 
+Iniciando el proyecto con 'npm start'...
 ![evidencia1](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/cae4072d-c497-440a-8241-1b454763ab29)
