@@ -1,6 +1,5 @@
 Objetivo:
-
-- La gestión horaria es esencial en este contexto junto con la organización, debido a la importancia que tiene en la planificación, optimización de recursos, tiempo y productividad.
+- Desarrollar una aplicación web que reemplace el sistema de toma de exámenes manual que se realiza en un hospital público, buscando mejorar la eficiencia en la gestión del tiempo y disminuir errores por parte del personal administrativo.
 
 Criterios de éxito:
 - Funcionalidad, encargarnos de que el proyecto sea sencillo de utilizar.
