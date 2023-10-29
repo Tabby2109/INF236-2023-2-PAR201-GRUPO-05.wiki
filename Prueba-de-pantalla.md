@@ -1,5 +1,7 @@
-Prototipo funcional para la historia de usuario HU 1 y 2
+Primero, se agrega un prototipo funcional para crear un paciente y que así no deban reingresarse los datos de este.
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/c562d2d3-7028-4843-84bc-f01ffb7d93ce)
 
+Prototipo funcional para la historia de usuario HU 1 y 2
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/a6d4d48a-534f-4506-8b3a-625f4524100f)
 
