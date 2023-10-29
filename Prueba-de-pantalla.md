@@ -26,4 +26,5 @@ Luego, al presionar el botón de 'Solicitar Cita' se debe guardar en la base de 
 
 
 ¿Cómo debiese interactuar con el sistema?
+
 Al presionar el botón, se modifica la hora del paciente, así, se deja satisfecho al paciente.
