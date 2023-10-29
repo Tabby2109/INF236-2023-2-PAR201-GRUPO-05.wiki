@@ -1,1 +1,1 @@
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/88949843/94b6cffd-7149-46a9-817b-fe475ac6a514)
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/88949843/776a4619-bb47-4541-8e54-53b35b52a276)
