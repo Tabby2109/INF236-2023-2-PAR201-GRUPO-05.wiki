@@ -2,7 +2,7 @@ Primero, se agrega un prototipo funcional para crear un paciente y que así no d
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/c562d2d3-7028-4843-84bc-f01ffb7d93ce)
 
-Prototipo funcional para la historia de usuario HU 1 y 2
+Prototipo funcional para la historia de usuario HU 1 y 2 (Están relacionadas ya que comparten la misma interfaz)
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/5360fd00-d184-4fba-88d5-d039ae06495d)
 
