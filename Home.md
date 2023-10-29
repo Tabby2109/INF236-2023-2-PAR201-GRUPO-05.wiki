@@ -8,3 +8,4 @@ Bienvenidos a INF236-2023-2-PAR201-GRUPO-05 wiki!
 * [Diagrama de Secuencia HU: 02](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Secuencia-%7C-HU-02:-Evitar-topes-y-confusiones)
 * [Diagrama de Secuencia HU: 03](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Secuencia-%7C-HU-03:-Reagendar-horas)
 * [Evidencia](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Evidencia)
+* [Prueba de Pantalla](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Prueba-de-pantalla)
