@@ -3,6 +3,7 @@ Primero, se agrega un prototipo funcional para crear un paciente y que así no d
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/c562d2d3-7028-4843-84bc-f01ffb7d93ce)
 
 ¿Cómo debiese interactuar con el sistema?
+
 Al presionar el botón se agregan los datos del paciente a la base de datos MongoDB.
 
 Prototipo funcional para la historia de usuario HU 1 y 2 (Están relacionadas ya que comparten la misma interfaz)
@@ -10,6 +11,7 @@ Prototipo funcional para la historia de usuario HU 1 y 2 (Están relacionadas ya
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/5360fd00-d184-4fba-88d5-d039ae06495d)
 
 ¿Cómo debiese interactuar con el sistema?
+
 Primero, el calendario debe estar conectado a la database de Mongo DB, de forma que se muestren solamente las horas disponibles dependiendo del día.
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/00ff5b4a-6c14-4ed4-b457-b50ce1dd53d6)
