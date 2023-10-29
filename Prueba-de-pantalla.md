@@ -31,4 +31,4 @@ Se agrega un prototipo funcional para crear un paciente y que así no deban rein
 
 ¿Cómo debiese interactuar con el sistema?
 
-> Al presionar el botón, se modifica la hora del paciente, así, se deja satisfecho al paciente.
+> Al presionar el botón, se modifica la hora del paciente dentro de la base de datos MongoDB, así, se deja satisfecho al paciente.
