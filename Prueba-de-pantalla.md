@@ -10,7 +10,8 @@ Se agrega un prototipo funcional para crear un paciente y que así no deban rein
 
 (Están relacionadas ya que comparten la misma interfaz)
 
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/5360fd00-d184-4fba-88d5-d039ae06495d)
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/c22d647b-059b-489a-a3a6-1f6b35c01e55)
+
 
 ¿Cómo debiese interactuar con el sistema?
 
