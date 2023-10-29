@@ -4,7 +4,7 @@ Primero, se agrega un prototipo funcional para crear un paciente y que así no d
 
 ¿Cómo debiese interactuar con el sistema?
 
-Al presionar el botón se agregan los datos del paciente a la base de datos MongoDB.
+> Al presionar el botón se agregan los datos del paciente a la base de datos MongoDB.
 
 **Prototipo funcional para la historia de usuario HU 1 y 2** (Están relacionadas ya que comparten la misma interfaz)
 
@@ -12,7 +12,7 @@ Al presionar el botón se agregan los datos del paciente a la base de datos Mong
 
 ¿Cómo debiese interactuar con el sistema?
 
-Primero, el calendario debe estar conectado a la database de Mongo DB, de forma que se muestren solamente las horas disponibles dependiendo del día.
+> Primero, el calendario debe estar conectado a la database de Mongo DB, de forma que se muestren solamente las horas disponibles dependiendo del día.
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/00ff5b4a-6c14-4ed4-b457-b50ce1dd53d6)
 
@@ -27,4 +27,4 @@ Luego, al presionar el botón de 'Solicitar Cita' se debe guardar en la base de 
 
 ¿Cómo debiese interactuar con el sistema?
 
-Al presionar el botón, se modifica la hora del paciente, así, se deja satisfecho al paciente.
+> Al presionar el botón, se modifica la hora del paciente, así, se deja satisfecho al paciente.
