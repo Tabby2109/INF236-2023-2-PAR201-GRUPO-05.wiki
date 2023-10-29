@@ -25,7 +25,8 @@ Se agrega un prototipo funcional para crear un paciente y que así no deban rein
 **Prototipo funcional para la historia de usuario HU 3**
 
 
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/8a6a8264-6359-4cd6-97e8-84e3d2df40f0)
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/4b821adc-fb8e-4b2b-95fe-9d831e1e9845)
+
 
 
 ¿Cómo debiese interactuar con el sistema?
