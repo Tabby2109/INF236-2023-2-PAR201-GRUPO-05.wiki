@@ -16,7 +16,7 @@ Primero, se agrega un prototipo funcional para crear un paciente y que así no d
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/00ff5b4a-6c14-4ed4-b457-b50ce1dd53d6)
 
-Luego, al presionar el botón de 'Solicitar Cita' se debe guardar en la base de datos la hora asignada al paciente, junto a sus datos, además de enviar el comprobante de la hora al paciente.
+> Luego, al presionar el botón de 'Solicitar Cita' se debe guardar en la base de datos la hora asignada al paciente, junto a sus datos, además de enviar el comprobante de la hora al paciente.
 
 
 **Prototipo funcional para la historia de usuario HU 3**
