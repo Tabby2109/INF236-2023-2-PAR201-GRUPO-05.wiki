@@ -15,7 +15,7 @@ Se agrega un prototipo funcional para crear un paciente y que así no deban rein
 
 ¿Cómo debiese interactuar con el sistema?
 
-> Primero, el calendario debe estar conectado a la database de Mongo DB, de forma que se muestren solamente las horas disponibles dependiendo del día.
+> El calendario debe estar conectado a la database de Mongo DB, de forma que se muestren solamente las horas disponibles dependiendo del día y del tipo de examen involucrado, es decir, si pertenece a Scanner, Resonancia Magnética, Ecografía o Radiografía.
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/00ff5b4a-6c14-4ed4-b457-b50ce1dd53d6)
 
