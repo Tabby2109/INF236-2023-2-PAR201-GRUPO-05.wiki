@@ -24,4 +24,4 @@ Prototipo funcional para la historia de usuario HU 3
 
 
 ¿Cómo debiese interactuar con el sistema?
-Al presionar el botón, se modifica la hora del paciente, así,
+Al presionar el botón, se modifica la hora del paciente, así, se deja satisfecho al paciente.
