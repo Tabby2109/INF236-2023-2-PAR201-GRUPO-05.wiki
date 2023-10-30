@@ -19,6 +19,8 @@ Se agrega un prototipo funcional para crear un paciente y que así no deban rein
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/00ff5b4a-6c14-4ed4-b457-b50ce1dd53d6)
 
+> Ese mismo calendario debe ser reutilizado en otra página en la que se pueda visualizar como una pantalla de cine, para que así sea más fácil de visualizar por parte del personal administrativo encargado de atender a los pacientes.
+
 > Luego, al presionar el botón de 'Solicitar Cita' se debe guardar en la base de datos la hora asignada al paciente, junto a sus datos, además de enviar el comprobante de la hora al paciente.
 
 
