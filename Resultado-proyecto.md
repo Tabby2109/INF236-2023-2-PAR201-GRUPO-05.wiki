@@ -8,6 +8,13 @@ Evidencia entrega
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/88949843/488824ea-a9f0-4723-bf6d-ec717d4ee2e7)
 
 # Modificar hora de examen
+
+Vista al buscar
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/493897eb-6162-47db-b2b5-a398e2d30a7c)
 
+Vista al realizar modificación 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/6331268a-7ffc-4e17-920b-ed75925c610b)
+
+Vista de la modificación aplicada 
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/assets/94080891/9cfa8dba-8316-4fae-9fd4-628346e66c43)
+
