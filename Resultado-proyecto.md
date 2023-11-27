@@ -1,1 +1,1 @@
-El proyecto fue un éxito, hay aspectos generales en los que puede ser mejorable y/o escalable, sin embargo el proyecto cumple su función, y es utilizable en caso de llegar a implementarse.
+El proyecto encontramos que fue éxito en términos generales. Aunque existen oportunidades para mejoras y expansiones en diversos aspectos, en líneas generales, cumple con su propósito. En caso de llevarse a cabo la implementación, se puede aprovechar plenamente, aprovechando las áreas identificadas para mejoras potenciales y escalabilidad.
