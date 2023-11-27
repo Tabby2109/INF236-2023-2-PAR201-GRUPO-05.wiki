@@ -1,1 +1,1 @@
-El proyecto fue un éxito
+El proyecto fue un éxito, hay aspectos generales en los que puede ser mejorable y/o escalable, sin embargo el proyecto cumple su función, y es utilizable en caso de llegar a implementarse.
