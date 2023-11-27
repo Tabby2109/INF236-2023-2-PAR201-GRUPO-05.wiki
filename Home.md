@@ -9,3 +9,4 @@ Bienvenidos a INF236-2023-2-PAR201-GRUPO-05 wiki!
 * [Diagrama de Secuencia HU: 03](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Diagrama-de-Secuencia-%7C-HU-03:-Reagendar-horas)
 * [Evidencia](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Evidencia)
 * [Prueba de Pantalla](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Prueba-de-pantalla)
+* [Resultado Proyecto](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-05/wiki/Resultado-proyecto)
